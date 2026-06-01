@@ -1,0 +1,44 @@
+# 团队配置模板
+# 复制此文件为 team.yaml 并修改
+
+team:
+  name: "default"
+  max_concurrent_agents: 4
+  max_spawn_depth: 1
+  max_children_per_agent: 5
+
+agents:
+  - agent_id: main
+    name: "项目协调专家"
+    workspace: "workspace-main"
+    model: "sensenova-sensenova-6.7-flash-lite"
+    max_concurrent: 1
+    timeout_seconds: 1800
+
+  - agent_id: developer
+    name: "开发工程师"
+    workspace: "workspace-developer"
+    model: "sensenova-sensenova-6.7-flash-lite"
+    max_concurrent: 1
+    timeout_seconds: 1800
+
+  - agent_id: researcher
+    name: "调研专家"
+    workspace: "workspace-researcher"
+    model: "sensenova-sensenova-6.7-flash-lite"
+    max_concurrent: 1
+    timeout_seconds: 1800
+
+  - agent_id: tester
+    name: "测试工程师"
+    workspace: "workspace-tester"
+    model: "sensenova-sensenova-6.7-flash-lite"
+    max_concurrent: 1
+    timeout_seconds: 1800
+
+  - agent_id: deputy
+    name: "副协调员"
+    workspace: "workspace-deputy"
+    model: "sensenova-sensenova-6.7-flash-lite"
+    max_concurrent: 1
+    timeout_seconds: 1800

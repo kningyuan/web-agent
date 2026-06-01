@@ -1,0 +1,46 @@
+# web-agent .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 测试
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 运行时数据（不追踪）
+data/
+!.gitkeep
+
+# 配置文件（敏感信息）
+.env
+.env.local
+config/*.local.yaml
+
+# 日志
+logs/
+
+# 临时文件
+*.tmp
+*.bak
+*.bak.*
+*.swp
+
+# 操作系统
+.DS_Store
+Thumbs.db

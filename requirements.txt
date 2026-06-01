@@ -1,0 +1,23 @@
+# web-agent 依赖
+
+# 核心
+pydantic>=2.0.0
+pyyaml>=6.0
+
+# 日志
+python-json-logger>=2.0.0
+
+# 加密
+cryptography>=41.0.0
+
+# 测试
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+
+# 监控（可选）
+prometheus-client>=0.17.0
+
+# 类型检查（开发）
+mypy>=1.0.0
+types-PyYAML>=6.0.0

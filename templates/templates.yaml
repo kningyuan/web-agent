@@ -1,0 +1,60 @@
+# 交付物模板
+# 每个 task_type 对应一个模板
+
+templates:
+  code-deliverable:
+    required_sections:
+      - "## 实现方案"
+      - "## 代码实现"
+      - "## 测试说明"
+    required_elements:
+      - "代码"
+      - "列表"
+    min_length: 500
+    output_format: markdown
+
+  research-report:
+    required_sections:
+      - "## 摘要"
+      - "## 背景"
+      - "## 分析"
+      - "## 结论"
+      - "## 建议"
+    required_elements:
+      - "表格"
+      - "列表"
+    min_length: 1000
+    output_format: markdown
+
+  strategy-plan:
+    required_sections:
+      - "## 目标"
+      - "## 现状分析"
+      - "## 策略"
+      - "## 执行计划"
+      - "## 风险评估"
+    required_elements:
+      - "表格"
+    min_length: 800
+    output_format: markdown
+
+  test-plan:
+    required_sections:
+      - "## 测试目标"
+      - "## 测试范围"
+      - "## 测试用例"
+      - "## 预期结果"
+    required_elements:
+      - "表格"
+      - "列表"
+    min_length: 500
+    output_format: markdown
+
+  content-article:
+    required_sections:
+      - "## 标题"
+      - "## 正文"
+    required_elements:
+      - "列表"
+    min_length: 300
+    output_format: markdown
